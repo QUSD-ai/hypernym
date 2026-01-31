@@ -1,0 +1,12 @@
+{
+  "name": "hypernym",
+  "version": "0.1.0",
+  "description": "Semantic compression engine - taxonomies, predictions, market gaps",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "build": "bun build src/index.ts --outdir dist --target node"
+  },
+  "keywords": ["hypernym", "taxonomy", "semantic", "compression", "signals"],
+  "license": "MIT"
+}
